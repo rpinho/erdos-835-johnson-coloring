@@ -1,5 +1,7 @@
 # Erdős Problem #835: Three New Upper Bounds on Johnson Graph Chromatic Numbers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25679188.svg)](https://doi.org/10.5281/zenodo.25679188)
+
 ![Erdos #835 Social Preview](assets/social_preview.png)
 
 ## Headline Results
